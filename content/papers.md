@@ -8,15 +8,52 @@ toc: true
 
 ### 2026
 
-1. Akira Sakurai, Kazuyuki Shudo:<br>
+1. Takeru Hayasaka, Satoshi Uda, Ayako Hayasaka, Daisuke Kotani:<br>
+   "Kunai: Toward a Verifier-Safe Layered DSL for Nested Encapsulation Packet Filtering on eBPF",<br>
+   4th Workshop on EBPF and Kernel Extensions (eBPF'26), pp.75–82,<br>
+   2026年 9月29日
+* [DOI:10.1145/3837779.3838166](https://doi.org/10.1145/3837779.3838166)
+
+2. Daisuke Kotani, Kentaro Ohnishi, Hiroya Onoe:<br>
+   "In-network Access Control Based on Workload Identity in Cloud Infrastructure",<br>
+   Journal of Information Processing, Vol.34, pp.809-817,(Invited Paper),<br>
+   2026年 9月15日
+* [DOI:10.2197/ipsjjip.34.809](https://doi.org/10.2197/ipsjjip.34.809)
+
+3. Soichiro Ueda, Ai Nozaki, Daisuke Kotani, Yasuo Okabe:<br>
+   "Kubernetes-based Transparent Orchestration of Heterogeneous IoT Devices Through Peripheral Abstraction with WebAssembly",<br>
+   14th IEEE International Workshop on Architecture, Design, Deployment, and Management of Networks and Applications (ADMNET 2026),<br>
+   2026年 7月 7〜10日
+* [DOI:10.1109/COMPSAC69091.2026.00277](https://doi.org/10.1109/COMPSAC69091.2026.00277)
+
+4. Masahito Kumazaki, Daisuke Kotani, Yasuo Okabe:<br>
+   "Automated Attack Trace Generation: Investigating Coverage and Cleanup Resilience",<br>
+   16th IEEE International Workshop on Network Technologies for Security, Administration & Protection (NETSAP 2026),<br>
+   2026年7月7〜10日
+* [DOI:10.1109/COMPSAC69091.2026.00416](https://doi.org/10.1109/COMPSAC69091.2026.00416)
+
+5. Shinnosuke Kataoka, Daisuke Kotani, Yasuo Okabe:<br>,
+   "Generating Diverse Network Control Policies for Cyber Attack Response Support via Service Dependency Graph Exploration",<br>
+   The 2026 IEEE 50th Annual Computer Software and Applications Conference (COMPSAC),<br>
+   2026年 7月 7〜10日
+* [DOI:10.1109/COMPSAC69091.2026.00088](https://doi.org/10.1109/COMPSAC69091.2026.00088)
+
+6. Yuki Yamada, Daisuke Kotani, Kota Tsubouchi, Hidehito Gomi, Yasuo Okabe,<br>
+   "Indoor Space Authentication by ISS-based Keypoint Extraction from 3D Point Clouds",<br>
+   The 2026 IEEE International Conference on Pervasive Computing and Communications (PerCom 2026), Work-in-Progress (WiP) Session,<br>
+   2026年 3月16〜20日
+
+* [DOI:10.1109/PerComWorkshops68308.2026.11585221](https://doi.org/10.1109/PerComWorkshops68308.2026.11585221)
+
+7. Akira Sakurai, Kazuyuki Shudo:<br>
    "A Fully Local Last-Generated Rule in a Blockchain",<br>
    IEEE Access, Vol.14, pp.2169-3536,<br>
    2026年 6月 8日
 
-   * [DOI:10.1109/ACCESS.2026.3701042](https://doi.org/10.1109/ACCESS.2026.3701042)
-   * Preprint: [arXiv:2411.08439](https://arxiv.org/abs/2411.08439), 2024年 11月 13日
+* [DOI:10.1109/ACCESS.2026.3701042](https://doi.org/10.1109/ACCESS.2026.3701042)
+* Preprint: [arXiv:2411.08439](https://arxiv.org/abs/2411.08439), 2024年 11月 13日
 
-2. Yuito Ueda, Akira Sakurai, Taishi Nakai, Kazuyuki Shudo:<br>
+8. Yuito Ueda, Akira Sakurai, Taishi Nakai, Kazuyuki Shudo:<br>
    "Incentive Incompatibility of High Bandwidth Mode in Bitcoin's Compact Block Relay",<br>
    Proc. 2026 IEEE Int'l Conf. on Blockchain and Cryptocurrency (IEEE ICBC 2026),
    2026年 6月 1〜5日 (short paper)
@@ -31,21 +68,28 @@ toc: true
    * [DOI:10.1109/OJCS.2025.3644694](https://doi.org/10.1109/OJCS.2025.3644694)
    * Preprint: [arXiv:2406.00595](https://arxiv.org/abs/2406.00595), 2024年 6月 2日
 
-2. Keitaro Takayanagi, Shiori Hironaka, Kazuyuki Shudo:<br>
+2. Hiroya Onoe, Daisuke Kotani, Yasuo Okabe:<br>
+   "Tiaccoon: Unified Access Control with Multiple Transports in Container Networks",<br>
+   ACM/IFIP Middleware 2025,<br>
+   2025年12月14日
+
+   * [DOI:10.1145/3721462.3770783](https://doi.org/10.1145/3721462.3770783)
+
+3. Keitaro Takayanagi, Shiori Hironaka, Kazuyuki Shudo:<br>
    "Measuring Geographic Preferences in Social Networks Beyond Population Bias",<br>
    Proc. 10th Int'l Workshop on Application of Big Data for Computational Social Science (ABCSS 2025),<br>
    2025年 12月 9日
 
    * 論文 (草稿): [takayanagi-ABCSS-2025-geo-pref.pdf](http://www.shudo.net/publications/202512-ABCSS-2025-geo-pref/takayanagi-ABCSS-2025-geo-pref.pdf) (PDF ファイル, 1479 KiB)
 
-3. Kakeru Hayashi, Akira Sakurai, Kazuyuki Shudo:<br>
+4. Kakeru Hayashi, Akira Sakurai, Kazuyuki Shudo:<br>
    "An Experimental Analysis of Blockchain Mining Using Game Theory",<br>
    7th Int'l Conf. on Blockchain Computing and Applicatios (BCCA 2025),<br>
    2025年 10月 14〜17日 (short paper)
 
    * 論文 (草稿): [hayashi-BCCA-2025-game-theory.pdf](http://www.shudo.net/publications/202510-BCCA-2025-game-theory/hayashi-BCCA-2025-game-theory.pdf) (PDF ファイル, 1180 KiB)
 
-4. Raiki Tamura, Daisuke Kotani, Kazuyuki Shudo, Yasuo Okabe:<br>
+5. Raiki Tamura, Daisuke Kotani, Kazuyuki Shudo, Yasuo Okabe:<br>
    "Bringing Together Cross-ISA Checkpoint/Restoration and AOT Compiration of WebAssembly Programs",<br>
    22nd Int'l Conf. on Managed Programming Languages and Runtimes (MPLR 2025),<br>
    2025年 10月 14日 (投稿 18件, 採択 11件)
@@ -53,35 +97,47 @@ toc: true
    * [DOI:10.1145/3759426.3760985](https://doi.org/10.1145/3759426.3760985)
    * 論文 (草稿): [tamura-MPLR-2025-WASM.pdf](http://www.shudo.net/publications/202510-MPLR-2025-WASM/tamura-MPLR-2025-WASM.pdf) (PDF ファイル, 2694 KiB)
 
-5. Kazuyuki Shudo, Tsuyoshi Hasegawa, Yuito Ueda, Hiroshige Umino, Masahiro Sano, Keisuke Sogawa:<br>
-   "Ridesharing Simulation to Explore Matching Algorithms",
-Proc. 29th Int'l Symposium on Distributed Simulation and Real Time Applications (DS-RT 2025), pp.17-26,<br>
-   2025年 9月 17〜19日 (採択 regular paper 21件, 採択率 50% くらい)
+6. Kazuyuki Shudo, Tsuyoshi Hasegawa, Yuito Ueda, Hiroshige Umino, Masahiro Sano, Keisuke Sogawa:<br>
+      "Ridesharing Simulation to Explore Matching Algorithms",
+   Proc. 29th Int'l Symposium on Distributed Simulation and Real Time Applications (DS-RT 2025), pp.17-26,<br>
+      2025年 9月 17〜19日 (採択 regular paper 21件, 採択率 50% くらい)
 
    * スライド: [ウェブページ](http://www.shudo.net/publications/202509-DS-RT-2025-ridesharing/) (24 pages, HTML)
    * 論文 (草稿): [shudo-DS-RT-2025-ridesharing.pdf](http://www.shudo.net/publications/202509-DS-RT-2025-ridesharing/shudo-DS-RT-2025-ridesharing.pdf) (PDF ファイル, 1702 KiB)
 
-6. Rikuya Miyashita, Shiori Hironaka, Kazuyuki Shudo:<br>
+7. Kosei Shimoda, Daisuke Kotani, Yasuo Okabe:<br>
+   "Impact Evaluation of Attacks on Data Flows in Systems With Heterogeneous Redundant Resources",<br>
+   The 15th IEEE International Workshop on Network Technologies for Security, Administration & Protection (NETSAP 2025),<br>
+  2025年 7月 8日〜11日
+
+   * [DOI:10.1109/COMPSAC65507.2025.00306](https://doi.org/10.1109/COMPSAC65507.2025.00306)
+
+8. Hiroaki Aoyama, Daisuke Kotani, Yasuo Okabe:<br>,
+   "Operational Planning of a Home Energy Management System Using Regional Weekly Weather Forecasts to Mitigate Surplus Electricity",<br>
+   The 13th IEEE International Workshop on Consumer Devices, Systems and Services (CDS 2025),<br>
+   2025年 7月 8日〜11日
+
+   * [DOI:10.1109/COMPSAC65507.2025.00245](https://doi.org/10.1109/COMPSAC65507.2025.00245)
+
+9. Rikuya Miyashita, Shiori Hironaka, Kazuyuki Shudo:<br>
    "Clustering Coefficient Reflecting Pairwise Relationships within Hyperedges",<br>
    Scientific Reports 15, 20729 (2025),<br>
    2025年 7月 1日
 
    * [DOI:10.1038/s41598-025-07869-8](https://doi.org/10.1038/s41598-025-07869-8)
    * Preprint: [arXiv:2410.23799](https://arxiv.org/abs/2410.23799), 2024年 10月 31日
-
-7. Taishi Nakai, Akira Sakurai, Kazuyuki Shudo:<br>
+10. Taishi Nakai, Akira Sakurai, Kazuyuki Shudo:<br>
    "The More Halving Advances, the More Rational Double Spending Attack is",<br>
    Proc. IEEE 43rd Int'l Conf. on Consumer Electronics (IEEE ICCE 2025),<br>
    2025年 1月 11〜14日
 
    * 論文 (草稿): [nakai-ICCE-2025-halving.pdf](http://www.shudo.net/publications/202501-ICCE-2025-halving/nakai-ICCE-2025-halving.pdf) (PDF ファイル, 1012 KiB)
-
-8. Shinnosuke Masuda, Kazuyuki Shudo:<br>
+11. Shinnosuke Masuda, Kazuyuki Shudo:<br>
    "Loss Based Byzantine Resilience for Decentralized Learning",<br>
    Proc. IEEE 43rd Int'l Conf. on Consumer Electronics (IEEE ICCE 2025),<br>
    2025年 1月 11〜14日
-   * 論文 (草稿): [masuda-ICCE-2025-decentralized-learning.pdf](http://www.shudo.net/publications/202501-ICCE-2025-decentralized-learning/masuda-ICCE-2025-decentralized-learning.pdf) (PDF ファイル, 841 KiB)
 
+   * 論文 (草稿): [masuda-ICCE-2025-decentralized-learning.pdf](http://www.shudo.net/publications/202501-ICCE-2025-decentralized-learning/masuda-ICCE-2025-decentralized-learning.pdf) (PDF ファイル, 841 KiB)
 9. Shinnosuke Masuda, Tsuyoshi Hasegawa, Kazuyuki Shudo, Kenjiro Cho:<br>
    "Balancing Computing and Networking in Autonomous Edge Clouds",<br>
    Proc. 22nd IEEE Consumer Communications & Networking Conference (IEEE CCNC 2025), pp.536-542,<br>
@@ -92,12 +148,12 @@ Proc. 29th Int'l Symposium on Distributed Simulation and Real Time Applications 
 
 ### 2024
 
-1.  Akira Sakurai, Kazuyuki Shudo:<br>
+1. Akira Sakurai, Kazuyuki Shudo:<br>
    "Tie-Breaking Rule Based on Partial Proof of Work in a Blockchain",<br>
    IEEE Access, Vol.12, pp.197999-198014,<br>
    2024年 12月 23日
-    * [DOI:10.1109/ACCESS.2024.3521426](https://doi.org/10.1109/ACCESS.2024.3521426)
 
+   * [DOI:10.1109/ACCESS.2024.3521426](https://doi.org/10.1109/ACCESS.2024.3521426)
 2. Shiori Hironaka, Mitsuo Yoshida, Kazuyuki Shudo:<br>
       "Comparing User Activity on X and Mastodon",<br>
       Proc. 9th Int'l Workshop on Application of Big Data for Computational Social Science (<a href="https://css-japan.com/en/abcss2024/">ABCSS 2024</a>),<br>
@@ -106,7 +162,6 @@ Proc. 29th Int'l Symposium on Distributed Simulation and Real Time Applications 
    * 論文 (草稿):
      [hironaka-ABCSS-2024-Fediverse.pdf](http://www.shudo.net/publications/202412-ABCSS-2024-Fediverse/hironaka-ABCSS-2024-Fediverse.pdf) (PDF ファイル, 921 KiB)
    * Preprint: [arXiv:2503.07068](https://arxiv.org/abs/2503.07068), 2025年 3月 10日
-
 3. Tsuyoshi Hasegawa, Shiori Hironaka, Kazuyuki Shudo:<br>
    "Estimation of Graph Features Based on Random Walks Using Neighbors' Properties",<br>
    Proc. 25th Int'l Conf. on Web Information Systems Engineering (WISE 2024), LNCS 15437, pp.456-466,<br>
@@ -115,35 +170,30 @@ Proc. 29th Int'l Symposium on Distributed Simulation and Real Time Applications 
    * [DOI:10.1007/978-981-96-0567-5_32](https://doi.org/10.1007/978-981-96-0567-5_32)
    * 拡張版: [arXiv:2409.08599](https://arxiv.org/abs/2409.08599), 2024年 9月 16日
    * 論文 (草稿): [hasegawa-WISE-2024-random-walk.pdf](http://www.shudo.net/publications/202412-WISE-2024-random-walk/hasegawa-WISE-2024-random-walk.pdf)  (PDF ファイル, 1282 KiB)
-
 4. Yuto Takei, Kazuyuki Shudo:<br>
    "Effective Ethereum Staking in Cryptocurrency Exchanges",<br>
    Proc. 7th IEEE Int'l Conf. on Blockchain (IEEE Blockchain 2024),<br>
    2024年 8月 19～22日 (short paper, 投稿 180件, regular/short paper 採択 49件)
 
    * 論文 (草稿): [takei-Blockchain-2024-staking.pdf](http://www.shudo.net/publications/202408-Blockchain-2024-staking/takei-Blockchain-2024-staking.pdf) (PDF ファイル, 791 KiB)
-
 5. Hidemasa Tanaka, Shiori Hironaka, Kazuyuki Shudo:<br>
    "Correlation Analysis of Reward Rate in a DPoS Blockchain",<br>
    Proc. 7th IEEE Int'l Conf. on Blockchain (IEEE Blockchain 2024, FBS2024),<br>
    2024年 8月 19～22日 (workshop paper)
 
    * 論文 (草稿): [tanaka-Blockchain-2024-DPoS.pdf](http://www.shudo.net/publications/202408-Blockchain-2024-DPoS/tanaka-Blockchain-2024-DPoS.pdf) (PDF ファイル, 951 KiB)
-
 6. Shinnosuke Masuda, Taishi Nakai, Tsuyoshi Hasegawa, Akira Sakurai, Kazuyuki Shudo:<br>
    "High-Bandwidth Node Selection in Compact Block Relay",<br>
    Proc. 20th IEEE Int'l Conf. on Green Computing and Communications (IEEE GreenCom 2024, Int'l Workshop on Recent Advancement in Green Computing),<br>
    2024年 8月 19～22日 (workshop paper)
 
    * 論文 (草稿): [masuda-GreenCom-2024-CBR.pdf](http://www.shudo.net/publications/202408-GreenCom-2024-CBR/masuda-GreenCom-2024-CBR.pdf) (PDF ファイル, 1057 KiB)
-
 7. Taishi Nakai, Akira Sakurai, Shiori Hironaka, Kazuyuki Shudo:<br>
    "A Formulation of the Trilemma in Proof of Work Blockchain",<br>
    IEEE Access, Vol.12, pp.80559-80578,<br>
    2024年 6月 5日
 
-   * [DOI:10.1109/ACCESS.2024.3410025](https://doi.org/10.1109/ACCESS.2024.3410025)[](https://doi.org/10.1109/ACCESS.2024.3410025)
-
+   * [DOI:10.1109/ACCESS.2024.3410025](https://doi.org/10.1109/ACCESS.2024.3410025)
 8. Yuto Takei, Kazuyuki Shudo:<br>
    "Pragmatic Analysis of Key Management for Cryptocurrency Custodians",<br>
    Proc. 2024 IEEE Int'l Conf. on Blockchain and Cryptocurrency (<a href="http://icbc2024.ieee-icbc.org/">IEEE ICBC 2024</a>), pp.524-542,<br>
@@ -151,7 +201,6 @@ Proc. 29th Int'l Symposium on Distributed Simulation and Real Time Applications 
 
    * スライド: [ウェブページ](http://www.shudo.net/publications/202405-ICBC-2024-key-mgmt/) (19 pages, HTML)
    * 論文 (草稿): [takei-ICBC-2024-key-mgmt.pdf](http://www.shudo.net/publications/202405-ICBC-2024-key-mgmt/takei-ICBC-2024-key-mgmt.pdf) (PDF ファイル, 987 KiB)
-
 9. Yuto Takei, Kazuyuki Shudo:<br>
    "FATF Travel Rule’s Technical Challenges and Solution Taxonomy",<br>
    Proc. 2024 IEEE Int'l Conf. on Blockchain and Cryptocurrency (<a href="http://icbc2024.ieee-icbc.org/">IEEE ICBC 2024</a>), pp.729-744,<br>
@@ -159,14 +208,12 @@ Proc. 29th Int'l Symposium on Distributed Simulation and Real Time Applications 
 
    * スライド: [ウェブページ](http://www.shudo.net/publications/202405-ICBC-2024-FATF-travel-rule/) (12 pages, HTML)
    * 論文 (草稿): [takei-ICBC-2024-FATF-travel-rule.pdf](http://www.shudo.net/publications/202405-ICBC-2024-FATF-travel-rule/takei-ICBC-2024-FATF-travel-rule.pdf) (PDF ファイル, 968 KiB)
-
 10. Hidemasa Tanaka, Shiori Hironaka, Kazuyuki Shudo: <br>
     "Quantitative Analysis of the Reward Rate Disparity Among Delegators in a DPoS Blockchain",<br>
     Proc. 2024 IEEE Int'l Conf. on Big Data and Smart Computing ([IEEE BigComp 2024](http://bigcomputing.org/conf2024/)), pp.136-142,<br>
     2024年 2月 18日〜21日 (full paper, 投稿 126件, 採択 full paper 41件)
 
     * 論文 (草稿): [tanaka-BigComp-2024-DPoS.pdf](http://www.shudo.net/publications/202402-BigComp-2024-DPoS/tanaka-BigComp-2024-DPoS.pdf) (PDF ファイル, 1778 KiB)
-
 11. Taishi Nakai, Kazuyuki Shudo:<br>
     "Impacts on Fork Rate of Changes of Block Size and Block Generation Time for Blockchain Scalability",<br>
     Proc. IEEE 42nd Inte'l Conf. on Consumer Electronics ([IEEE ICCE 2024](https://icce.org/2024/)),<br>
@@ -523,27 +570,22 @@ Proc. 29th Int'l Symposium on Distributed Simulation and Real Time Applications 
    2026年 3月 3日〜5日
 
    * 研究会 [プログラム](https://ken.ieice.org/ken/program/?tgs_regid=1705f6c1f4d9b098dacd43164a48c997eba065ae60b780989aaf68c077a10b19)
-
 2. 高柳慶太郎, 廣中詩織, 首藤一幸:<br>
    "ソーシャルネットワークにおけるユーザの分布を考慮した地理的近接性の分析"<br>
    ポスター発表, 第5回計算社会科学会大会 (CSSJ 2026),<br>
    2026年 3月 2～4日
-
 3. Zibo Xu, Akira Sakurai, Taishi Nakai, Kazuyuki Shudo:<br>
    "Common Ancestor: A Composable Tie-Breaking Property to Mitigate Stubborn Mining Attacks",<br>
    第18回データ工学と情報マネジメントに関するフォーラム (DEIM 2026),<br>
    2026年 2月 28日〜3月 5日
-
 4. 高柳慶太郎, 廣中詩織, 首藤一幸:<br>
    "人口分布の偏りを補正したソーシャルネットワークにおける地理的近接性の指標",<br>
    ポスター発表, ネットワーク科学研究会2025,<br>
    2026年 2月 17〜19日
-
 5. 池田健人, 櫻井晶, 首藤一幸:<br>
    "高頻度なブロックチェーンのフォークがビットコインのマイニング公平性に与える影響の定量的な解析",<br>
    2026年 暗号と情報セキュリティシンポジウム (SCIS 2026), 論文集,<br>
    2026年 1月 26日〜30日
-
 6. 中井大志:<br>
    "あなたの「分散度」計測は本当に正しいですか？ ― PoWブロックチェーン分散度指標の統計的評価フレームワーク ―",<br>
    ポスター発表, 2026年 暗号と情報セキュリティシンポジウム (SCIS 2026),<br>
@@ -555,43 +597,36 @@ Proc. 29th Int'l Symposium on Distributed Simulation and Real Time Applications 
    "ソーシャルネットワークにおける人口の偏りを考慮した地理的選好の測定",<br>
    第21回 Webインテリジェンスとインタラクション (WI2) 研究会 ([案内ページ](https://www.sigwi2.org/cfano21.html)),<br>
    2025年 11月 2〜5日
-
 2. Zibo Xu, Akira Sakurai, Taishi Nakai, Kazuyuki Shudo:<br>
    "Common Ancestor: A Composable Tie-Breaking Property and Its Application in Defending Against Stubborn Mining Attacks",<br>
    コンピュータセキュリティシンポジウム2025 ([CSS 2025](https://www.iwsec.org/css/2025/)) 予稿集,<br>
    2025年 10月 27〜31日
-
 3. 前田史親, 櫻井晶, 中井大志, 首藤一幸:<br>
    "ネットワークトポロジーがBitcoinマイニングに与える影響",<br>
    電子情報通信学会 技術研究報告, Vol.125, No.178, IA2025-29, pp.82-89,<br>
    2025年 9月 16～17日
 
    * 研究会 [プログラム](https://ken.ieice.org/ken/program/?tgs_regid=c24a88ed46bf653f988b0d9be80887d8227ed30867e9b819e10cb74c0ea0fdff&tgid=IEICE-IA)
-
 4. 増田真之介, 廣中詩織, 首藤一幸:<br>
    "連合学習における貢献度指標としての独立学習精度の妥当性検証",<br>
    電子情報通信学会 技術研究報告, Vol.125, No.178, IA2025-16, pp.1-4,<br>
    2025年 9月 16～17日
 
    * 研究会 [プログラム](https://ken.ieice.org/ken/program/?tgs_regid=c24a88ed46bf653f988b0d9be80887d8227ed30867e9b819e10cb74c0ea0fdff&tgid=IEICE-IA)
-
 5. 中井大志:<br>
    "Nakamoto-styleとBFT-styleの統一的なアルゴリズムに向けて",<br>
    第21回 情報科学ワークショップ,<br>
    2025年 9月 15～17日
-
 6. 中井大志, 首藤一幸:<br>
    "ブロックチェーントリレンマ3要素に着目したNakamoto ConsensusとClassical Consensusの統一的な評価",<br>
    マルチメディア、分散、協調とモバイル [DICOMO 2025](http://www.dicomo.org/2025) シンポジウム論文集,<br>
    2025年 6月 25〜27日
-
 7. 櫻井晶, 首藤一幸:<br>
    "ハッシュレートの分布とブロック伝播遅延がマイニング公平性に与える影響",<br>
    電子情報通信学会 技術研究報告, Vol.125, No.24, NS2025-29, pp.77-82,<br>
    2025年 5月 15日〜16日
 
    * 研究会 [プログラム](https://ken.ieice.org/ken/program/?tgs_regid=327396e527da99b519ac9b0a69de5f9502379a9978b00ce87169d5a99ac1aa5c&tgid=IEICE-NS)
-
 8. 上田結大, 櫻井晶, 首藤一幸:<br>
    "Compact Block Relayにおけるモード選択がマイニング収益に与える影響",<br>
    電子情報通信学会 技術研究報告, Vol.124, No.419, NS2024-215, pp.119-122,<br>
@@ -602,21 +637,18 @@ Proc. 29th Int'l Symposium on Distributed Simulation and Real Time Applications 
    "ライドシェアリングシミュレータとその活用",<br>
    第17回データ工学と情報マネジメントに関するフォーラム (DEIM 2025),<br>
    2025年 2月 27日～3月 4日
-
 10. 長谷川毅, 上田結大, 首藤一幸, 海野弘成, 佐野正浩, 曾川景介:<br>
-   "ライドシェアリングにおけるマッチング方式の比較",<br>
-   第17回データ工学と情報マネジメントに関するフォーラム (DEIM 2025),<br>
-   2025年 2月 27日～3月 4日 (学生プレゼンテーション賞)
-
+    "ライドシェアリングにおけるマッチング方式の比較",<br>
+    第17回データ工学と情報マネジメントに関するフォーラム (DEIM 2025),<br>
+    2025年 2月 27日～3月 4日 (学生プレゼンテーション賞)
 11. 中井大志, 首藤一幸:<br>
-   "高い分権性が51%攻撃耐性を必ずしも上げるとは限らない",<br>
-   ポスター発表, 京都大学 第19回 ICTイノベーション,<br>
-   2025年 2月 19日
-
+    "高い分権性が51%攻撃耐性を必ずしも上げるとは限らない",<br>
+    ポスター発表, 京都大学 第19回 ICTイノベーション,<br>
+    2025年 2月 19日
 12. 櫻井晶, 首藤一幸:<br>
-   "複数のブロックチェーンを用いる分散マイニングプール",<br>
-   2025年 暗号と情報セキュリティシンポジウム (SCIS 2025) 論文集,<br>
-   2025年 1月 28日〜31日
+    "複数のブロックチェーンを用いる分散マイニングプール",<br>
+    2025年 暗号と情報セキュリティシンポジウム (SCIS 2025) 論文集,<br>
+    2025年 1月 28日〜31日
 
 ### 2024
 
@@ -624,102 +656,86 @@ Proc. 29th Int'l Symposium on Distributed Simulation and Real Time Applications 
    "ブロックチェーンにおけるトリレンマの数理的定式化とそのインパクト",<br>
    分散台帳とその応用技術特別研究会 (RC-94) 2024年度第3回会合, (一財)生産技術研究奨励会,<br>
    2024年 12月 2日
-
 2. 中井大志, 首藤一幸:<br>
    "高い分権性が51%攻撃耐性を高めるとは限らない",<br>
    電子情報通信学会 技術研究報告, Vol.124, No.255, ISEC2024-73, pp.71-78,<br>
    2024年 11月 14日〜15日
 
    * 研究会 [プログラム](https://ken.ieice.org/ken/program/?tgs_regid=fb18fae664e7c25059f2c8aea5eefe9e2c39271839a8452005e99cdc11f83699&tgid=IEICE-ISEC)
-
 3. 増田真之介, 首藤一幸:<br>
    "損失値に基づくビザンチン耐性分散型深層学習",<br>
    電子情報通信学会 技術研究報告, Vol.124, No.255, ISEC2024-72, pp.66-70,<br>
    2024年 11月 14日〜15日
 
    * 研究会 [プログラム](https://ken.ieice.org/ken/program/?tgs_regid=fb18fae664e7c25059f2c8aea5eefe9e2c39271839a8452005e99cdc11f83699&tgid=IEICE-ISEC)
-
 4. 中井大志, 首藤一幸:<br>
    "高い分権性が51%攻撃耐性を上げるとは限らない",<br>
    コンピュータセキュリティシンポジウム2024 ([CSS 2024](https://www.iwsec.org/css/2024/)) 予稿集,<br>
    2024年 10月 22日〜25日 (CSS 2024 最優秀論文賞)
-
 5. 櫻井晶, 首藤一幸:<br>
    "ブロックチェーンにおける完全にローカルなlast-generated rule",
    電子情報通信学会 技術研究報告, Vol.124, No.182, IA2024-19, pp.42-45,
    2024年 9月 5日〜6日
 
    * 研究会 [プログラム](https://ken.ieice.org/ken/program/?tgs_regid=288606b87e57a82c4905cdc55bec758c19038d1453ed6a4d5654c171d2f8d084&tgid=IEICE-IA)
-
 6. Tsuyoshi Hasegawa, Masuda Shinnosuke, Kazuyuki Shudo, Kenjiro Cho:<br>
    "Visualization of Drones and Servers in an Autonomous Edge Cloud",<br>
    Poster, 19th Asian Internet Engineering Conference ([AINTEC 2024](https://interlab.ait.ac.th/aintec2024)),<br>
    2024年 8月 9日
-
 7. 中井大志, 櫻井晶, 首藤一幸:<br>
    "半減期がある状況での二重支払い攻撃の経済合理性",<br>
    電子情報通信学会 技術研究報告, Vol.123, No.422, IA2023-87, pp.79-85,<br>
    2024年 3月 12日〜14日
 
    * 研究会 [プログラム](https://ken.ieice.org/ken/program/?tgs_regid=8ef85e5ff1af94b5f9a0653fe7fd3f1ea0325f604c5b240ec421c898f624dc6a&tgid=IEICE-IA)
-
 8. 田中秀昌, 廣中詩織, 首藤一幸:<br>
    "DPoSブロックチェーンにおける報酬率に関わる要素の分析",<br>
    電子情報通信学会 技術研究報告, Vol.123, No.422, IA2023-84, pp.59-65,<br>
    2024年 3月 12日〜14日
 
    * 研究会 [プログラム](https://ken.ieice.org/ken/program/?tgs_regid=8ef85e5ff1af94b5f9a0653fe7fd3f1ea0325f604c5b240ec421c898f624dc6a&tgid=IEICE-IA)
-
 9. 櫻井晶, 首藤一幸:<br>
    "ブロックチェーンにおけるマイニング公平性の定量的な解析",<br>
    電子情報通信学会 技術研究報告, Vol.123, No.422, IA2023-83, pp.54-58,<br><br>
    2024年 3月 12日〜14日
 
    * 研究会 [プログラム](https://ken.ieice.org/ken/program/?tgs_regid=8ef85e5ff1af94b5f9a0653fe7fd3f1ea0325f604c5b240ec421c898f624dc6a&tgid=IEICE-IA)
-
 10. 増田真之介, 長谷川毅, 中井大志, 櫻井晶, 首藤一幸:<br>
-   "Compact Block Relayにおける高帯域ノード選択方式",<br>
-   電子情報通信学会 技術研究報告, Vol.123, No.422, IA2023-82, pp.48-53,<br>
-   2024年 3月 12日〜14日
+    "Compact Block Relayにおける高帯域ノード選択方式",<br>
+    電子情報通信学会 技術研究報告, Vol.123, No.422, IA2023-82, pp.48-53,<br>
+    2024年 3月 12日〜14日
 
     * 研究会 [プログラム](https://ken.ieice.org/ken/program/?tgs_regid=8ef85e5ff1af94b5f9a0653fe7fd3f1ea0325f604c5b240ec421c898f624dc6a&tgid=IEICE-IA)
-
 11. Changle Wan, Kazuyuki Shudo:<br>
-   "Rerouting Tip Algorithm to Bypass Conflicting Transactions in Tangle",<br>
-   電子情報通信学会 技術研究報告, Vol.123, No.422, IA2023-81, pp.43-47,<br>
-   2024年 3月 12日〜14日
+    "Rerouting Tip Algorithm to Bypass Conflicting Transactions in Tangle",<br>
+    電子情報通信学会 技術研究報告, Vol.123, No.422, IA2023-81, pp.43-47,<br>
+    2024年 3月 12日〜14日
 
     * 研究会 [プログラム](https://ken.ieice.org/ken/program/?tgs_regid=8ef85e5ff1af94b5f9a0653fe7fd3f1ea0325f604c5b240ec421c898f624dc6a&tgid=IEICE-IA)
-
 12. 宮下陸矢, 廣中詩織, 首藤一幸:<br>
-   "局所的な密度の指標として機能するハイパーグラフ向けクラスタ係数",<br>
-   第16回データ工学と情報マネジメントに関するフォーラム ([DEIM 2024](https://confit.atlas.jp/guide/event/deim2024/top)),<br>
-   2024年 2月 28日〜3月 5日
-
+    "局所的な密度の指標として機能するハイパーグラフ向けクラスタ係数",<br>
+    第16回データ工学と情報マネジメントに関するフォーラム ([DEIM 2024](https://confit.atlas.jp/guide/event/deim2024/top)),<br>
+    2024年 2月 28日〜3月 5日
 13. 長谷川毅, 廣中詩織, 首藤一幸:<br>
-   "隣接ノードのプロパティを利用するランダムウォークベースのグラフ特徴量推定",<br>
-   第16回データ工学と情報マネジメントに関するフォーラム ([DEIM 2024](https://confit.atlas.jp/guide/event/deim2024/top)),<br>
-   2024年 2月 28日〜3月 5日
-
+    "隣接ノードのプロパティを利用するランダムウォークベースのグラフ特徴量推定",<br>
+    第16回データ工学と情報マネジメントに関するフォーラム ([DEIM 2024](https://confit.atlas.jp/guide/event/deim2024/top)),<br>
+    2024年 2月 28日〜3月 5日
 14. 廣中詩織, 林駆, 吉田光男, 首藤一幸:<br>
-   "XとMastodonへ投稿されるトピックの比較",<br>
-   第16回データ工学と情報マネジメントに関するフォーラム ([DEIM 2024](https://confit.atlas.jp/guide/event/deim2024/top)),<br>
-   2024年 2月 28日〜3月 5日
-
+    "XとMastodonへ投稿されるトピックの比較",<br>
+    第16回データ工学と情報マネジメントに関するフォーラム ([DEIM 2024](https://confit.atlas.jp/guide/event/deim2024/top)),<br>
+    2024年 2月 28日〜3月 5日
 15. 中井大志, 櫻井晶, 廣中詩織, 首藤一幸:<br>
-   "ブロックチェーントリレンマの数理的記述",<br>
-   ポスター発表, 京都大学 第18回 ICTイノベーション,<br>
-   2024年 2月 21日
-
+    "ブロックチェーントリレンマの数理的記述",<br>
+    ポスター発表, 京都大学 第18回 ICTイノベーション,<br>
+    2024年 2月 21日
 16. 中井大志, 廣中詩織, 首藤一幸:<br>
-   "ブロックチェーントリレンマの数理的定式化",<br>
-   2024年 暗号と情報セキュリティシンポジウム ([SCIS 2024](https://www.iwsec.org/scis/2024/)) 論文集,<br>
-   2024年 1月 23日〜26日
-
+    "ブロックチェーントリレンマの数理的定式化",<br>
+    2024年 暗号と情報セキュリティシンポジウム ([SCIS 2024](https://www.iwsec.org/scis/2024/)) 論文集,<br>
+    2024年 1月 23日〜26日
 17. 櫻井晶, 首藤一幸:<br>
-   "ブロックチェーンにおけるPartial Proof of Workに基づくチェーン競合解消ルール",<br>
-   2024年 暗号と情報セキュリティシンポジウム ([SCIS 2024](https://www.iwsec.org/scis/2024/)) 論文集,<br>
-   2024年 1月 23日〜26日
+    "ブロックチェーンにおけるPartial Proof of Workに基づくチェーン競合解消ルール",<br>
+    2024年 暗号と情報セキュリティシンポジウム ([SCIS 2024](https://www.iwsec.org/scis/2024/)) 論文集,<br>
+    2024年 1月 23日〜26日
 
 ### 2023
 
@@ -1209,38 +1225,32 @@ Proc. 29th Int'l Symposium on Distributed Simulation and Real Time Applications 
    学生奨励賞,
    第21回 Webインテリジェンスとインタラクション (WI2) 研究会,
    2025年 11月 5日
-
 2. 中井大志 ("A Formulation of the Trilemma in Proof of Work Blockchain"):
    第40回 電気通信普及財団賞 〜テレコムシステム技術学生賞〜 (入賞), 
    (公財)電気通信普及財団,
    2025年 3月 28日
 
    * 応募 22件から (最優秀賞と入賞合わせて) 6件
-
 3. 中井大志:
    令和6年度 総長賞, 京都大学,
    2025年 3月 11日
 
    * 推薦 18件から (学業と課外活動合わせて) 7件
-
-5. 長谷川毅 ("ライドシェアリングにおけるマッチング方式の比較"):
+4. 長谷川毅 ("ライドシェアリングにおけるマッチング方式の比較"):
    学生プレゼンテーション賞,
    第17回データ工学と情報マネジメントに関するフォーラム ([DEIM 2025](https://confit.atlas.jp/guide/event/deim2025/top)),
    2025年 2月 27日〜3月 4日
 
    * 当該セッションの発表 3件から 1件
-
-6. 中井大志 ("高い分権性が51%攻撃耐性を必ずしも上げるとは限らない"): 優秀研究賞, 京都大学 第19回 ICTイノベーション, 2025年 2月 19日
+5. 中井大志 ("高い分権性が51%攻撃耐性を必ずしも上げるとは限らない"): 優秀研究賞, 京都大学 第19回 ICTイノベーション, 2025年 2月 19日
 
    * 33件から 6件。
    * 京都大学 ICT 連携推進ネットワーク: 第19回 ICT イノベーション > [優秀研究賞](https://ict-nw.i.kyoto-u.ac.jp/ict-innovation/19th/優秀研究賞/)
-
 6. Taishi Nakai ("The More Halving Advances, the More Rational Double Spending Attack is"):
    Best Session Presentation Award, IEEE ICCE 2025,
    2025年 1月 13日
 
    * 当該セッションの発表 5件から 1件
-
 7. 中井大志 ("高い分権性が51%攻撃耐性を高めるとは限らない"):
    情報セキュリティ研究奨励賞, 電子情報通信学会 情報セキュリティ (ISEC) 研究会,
    2025年 1月
@@ -1255,37 +1265,31 @@ Proc. 29th Int'l Symposium on Distributed Simulation and Real Time Applications 
    2024年 10月 25日
 
    * CSS 2024 の論文 269件から 2件
-
 2. 中井大志 ("ブロックチェーントリレンマの数理的定式化"):
    SCIS 論文賞, 電子情報通信学会 情報セキュリティ (ISEC) 研究専門委員会,
    2025年 1月 (2024年 7月 3日通知)
 
    * 対象 228件から 8件
    * 規程：SCIS 2024において発表を行った若手（かつSCIS論文賞を未受賞）の講演者で、発表件数の4%程度。若手とは主に学部在学中もしくは学部卒業後10年以内を指す。
-
 3. 中井大志, 櫻井晶, 廣中詩織, 首藤一幸 ("ブロックチェーントリレンマの数理的記述"):
    2023年度 インターネットアーキテクチャ優秀研究賞, 電子情報通信学会 インターネットアーキテクチャ研究専門委員会,
    2024年 6月 17日
 
    * 2023年度の発表 100件から (最優秀研究賞も合わせて) 4件
      インターネットアーキテクチャ研究会: インターネットアーキテクチャ研究賞
-
 4. 中井大志 ("半減期がある状況での二重支払い攻撃の経済合理性"):
    インターネットアーキテクチャ研究会学生研究奨励賞, インターネットアーキテクチャ研究会 2023年度 第7回研究会,
    2024年 3月 12日〜14日
 
    * 受賞条件: 第一著者かつ発表者であり、最後まで参加した者
-
 5. 増田真之介 ("Compact Block Relayにおける高帯域ノード選択方式"):
    インターネットアーキテクチャ研究会学生研究奨励賞, インターネットアーキテクチャ研究会 2023年度 第7回研究会,
    2024年 3月 12日〜14日
 
    * 受賞条件: 第一著者かつ発表者であり、最後まで参加した者
-
 6. 長谷川毅 ("隣接ノードのプロパティを利用するランダムウォークベースのグラフ特徴量推定"): 学生プレゼンテーション賞, 第16回データ工学と情報マネジメントに関するフォーラム ([DEIM 2024](https://confit.atlas.jp/guide/event/deim2024/top)), 2024年 2月 28日〜3月 5日
 
    * 当該セッションの発表 4件から 1件
-
 7. 中井大志 ("ブロックチェーントリレンマの数理的記述"): 優秀研究賞, 京都大学 第18回 ICTイノベーション, 2024年 2月 21日
 
    * 55件から 8件。
