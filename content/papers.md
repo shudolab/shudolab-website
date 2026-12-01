@@ -6,6 +6,21 @@ toc: true
 ---
 ## Refereed Papers
 
+### 2026
+
+1. Akira Sakurai, Kazuyuki Shudo:<br>
+   "A Fully Local Last-Generated Rule in a Blockchain",<br>
+   IEEE Access, Vol.14, pp.2169-3536,<br>
+   2026年 6月 8日
+
+   * [DOI:10.1109/ACCESS.2026.3701042](https://doi.org/10.1109/ACCESS.2026.3701042)
+   * Preprint: [arXiv:2411.08439](https://arxiv.org/abs/2411.08439), 2024年 11月 13日
+
+2. Yuito Ueda, Akira Sakurai, Taishi Nakai, Kazuyuki Shudo:<br>
+   "Incentive Incompatibility of High Bandwidth Mode in Bitcoin's Compact Block Relay",<br>
+   Proc. 2026 IEEE Int'l Conf. on Blockchain and Cryptocurrency (IEEE ICBC 2026),
+   2026年 6月 1〜5日 (short paper)
+
 ### 2025
 
 1. Akira Sakurai, Kazuyuki Shudo:<br>
