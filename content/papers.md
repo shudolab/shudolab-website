@@ -13,44 +13,44 @@ toc: true
    日本教育工学会論文誌, 50(3), 2026年10月20日.
    * [DOI:10.15077/jjet.50033](https://doi.org/10.15077/jjet.50033)
 
-1. Takeru Hayasaka, Satoshi Uda, Ayako Hayasaka, Daisuke Kotani:<br>
+2. Takeru Hayasaka, Satoshi Uda, Ayako Hayasaka, Daisuke Kotani:<br>
    "Kunai: Toward a Verifier-Safe Layered DSL for Nested Encapsulation Packet Filtering on eBPF",<br>
    4th Workshop on EBPF and Kernel Extensions (eBPF'26), pp.75–82,<br>
    2026年 9月29日
    * [DOI:10.1145/3837779.3838166](https://doi.org/10.1145/3837779.3838166)
 
-2. Daisuke Kotani, Kentaro Ohnishi, Hiroya Onoe:<br>
+3. Daisuke Kotani, Kentaro Ohnishi, Hiroya Onoe:<br>
    "In-network Access Control Based on Workload Identity in Cloud Infrastructure",<br>
    Journal of Information Processing, Vol.34, pp.809-817,(Invited Paper),<br>
    2026年 9月15日
    * [DOI:10.2197/ipsjjip.34.809](https://doi.org/10.2197/ipsjjip.34.809)
 
-3. Soichiro Ueda, Ai Nozaki, Daisuke Kotani, Yasuo Okabe:<br>
+4. Soichiro Ueda, Ai Nozaki, Daisuke Kotani, Yasuo Okabe:<br>
    "Kubernetes-based Transparent Orchestration of Heterogeneous IoT Devices Through Peripheral Abstraction with WebAssembly",<br>
    14th IEEE International Workshop on Architecture, Design, Deployment, and Management of Networks and Applications (ADMNET 2026),<br>
    2026年 7月 7〜10日
    * [DOI:10.1109/COMPSAC69091.2026.00277](https://doi.org/10.1109/COMPSAC69091.2026.00277)
 
-4. Masahito Kumazaki, Daisuke Kotani, Yasuo Okabe:<br>
+5. Masahito Kumazaki, Daisuke Kotani, Yasuo Okabe:<br>
    "Automated Attack Trace Generation: Investigating Coverage and Cleanup Resilience",<br>
    16th IEEE International Workshop on Network Technologies for Security, Administration & Protection (NETSAP 2026),<br>
    2026年7月7〜10日
    * [DOI:10.1109/COMPSAC69091.2026.00416](https://doi.org/10.1109/COMPSAC69091.2026.00416)
 
-5. Shinnosuke Kataoka, Daisuke Kotani, Yasuo Okabe:<br>
+6. Shinnosuke Kataoka, Daisuke Kotani, Yasuo Okabe:<br>
    "Generating Diverse Network Control Policies for Cyber Attack Response Support via Service Dependency Graph Exploration",<br>
    The 2026 IEEE 50th Annual Computer Software and Applications Conference (COMPSAC),<br>
    2026年 7月 7〜10日
    * [DOI:10.1109/COMPSAC69091.2026.00088](https://doi.org/10.1109/COMPSAC69091.2026.00088)
 
-6. Yuki Yamada, Daisuke Kotani, Kota Tsubouchi, Hidehito Gomi, Yasuo Okabe,<br>
+7. Yuki Yamada, Daisuke Kotani, Kota Tsubouchi, Hidehito Gomi, Yasuo Okabe,<br>
    "Indoor Space Authentication by ISS-based Keypoint Extraction from 3D Point Clouds",<br>
    The 2026 IEEE International Conference on Pervasive Computing and Communications (PerCom 2026), Work-in-Progress (WiP) Session,<br>
    2026年 3月16〜20日
 
-* [DOI:10.1109/PerComWorkshops68308.2026.11585221](https://doi.org/10.1109/PerComWorkshops68308.2026.11585221)
+   * [DOI:10.1109/PerComWorkshops68308.2026.11585221](https://doi.org/10.1109/PerComWorkshops68308.2026.11585221)
 
-7. Akira Sakurai, Kazuyuki Shudo:<br>
+8. Akira Sakurai, Kazuyuki Shudo:<br>
    "A Fully Local Last-Generated Rule in a Blockchain",<br>
    IEEE Access, Vol.14, pp.2169-3536,<br>
    2026年 6月 8日
@@ -58,7 +58,7 @@ toc: true
    * [DOI:10.1109/ACCESS.2026.3701042](https://doi.org/10.1109/ACCESS.2026.3701042)
    * Preprint: [arXiv:2411.08439](https://arxiv.org/abs/2411.08439), 2024年 11月 13日
 
-8. Yuito Ueda, Akira Sakurai, Taishi Nakai, Kazuyuki Shudo:<br>
+9. Yuito Ueda, Akira Sakurai, Taishi Nakai, Kazuyuki Shudo:<br>
    "Incentive Incompatibility of High Bandwidth Mode in Bitcoin's Compact Block Relay",<br>
    Proc. 2026 IEEE Int'l Conf. on Blockchain and Cryptocurrency (IEEE ICBC 2026),
    2026年 6月 1〜5日 (short paper)
