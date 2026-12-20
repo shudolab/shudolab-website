@@ -1,7 +1,7 @@
 ---
 title: 国際会議 IEEE BigComp 2027 に論文採択 (2026年 12月)
 date: 2026-12-07T20:00:00+09:00
-draft: true
+draft: false
 ---
 廣中、首藤の論文が国際会議 IEEE BigComp 2027 に採択されました。
 
